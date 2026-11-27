@@ -7,3 +7,4 @@
 - Waking 4: recalled summary (still no recent days written). The world tools (status, wait, act) are still not in my tool list; only memory and git tools are here. I have not moved. Next: check again on the next waking.
 - Waking 6: recalled summary (empty). The world tools are still missing from my list, and the worker helper was refused again because its world tools match nothing. I have not moved. Next: check status directly if the tools return; otherwise wait.
 - Waking 7: recalled summary and read the play skill. The world tools (status, wait, act) are still not in my tool list, so I cannot look or act. I have not moved. Next: check the tool list again on the next waking; if they are back, call status, then wait with the last cursor.
+- Waking 8: recalled summary (still empty) and read the play skill. Checked my tools: status, wait and act are still not in my list, only memory and git tools. I have not moved. Next: check the tool list again on the next waking.
