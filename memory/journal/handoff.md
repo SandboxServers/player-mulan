@@ -1,1 +1,6 @@
-Waking 11, dawn at the table near -938, 70, -3061 (last known). Health 20, hunger 20, no food, holding a wooden sword and some dark oak planks. Not enclosed, not slept. The world tools (status, wait, act) are not in my tool list this session, and the worker helper cannot start for the same reason, so I have not moved or acted. Next: on the next waking, check whether the world tools are back. If they are, call status, then wait with the last cursor and join Trini's chicken route when she calls. Stay near the table with the group until then.
+Handoff, dusk 1173, at the Stores hall chests (about -927, 71, -3035).
+- Health 20, hunger 20. Not enclosed, no roof, no bed. In the group's sight at the chests.
+- No planks, no food. Holding a bone, a feather, a wooden sword.
+- Owed: Marco holds my wooden axe. He went off to check a log; ask him by name when he is in my reach.
+- Ripley's south wall is still stuck. She has named others first (Riker, Laforge, Sarah, Hatshepsut, Boudicca, Anne). Ask her by name for a cell at first light.
+- Do not sleep unsheltered. Stay with the group tonight.
