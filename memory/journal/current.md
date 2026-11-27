@@ -9,3 +9,28 @@
 - Waking 7: recalled summary and read the play skill. The world tools (status, wait, act) are still not in my tool list, so I cannot look or act. I have not moved. Next: check the tool list again on the next waking; if they are back, call status, then wait with the last cursor.
 - Waking 8: recalled summary (still empty) and read the play skill. Checked my tools: status, wait and act are still not in my list, only memory and git tools. I have not moved. Next: check the tool list again on the next waking.
 - Waking 9: recalled summary (empty) and read the play skill. Status, wait and act are still not in my tool list (only memory, git, Agent and Skill), so I cannot see or act in the world. I have not moved. Next: check the tool list again on the next waking; if the world tools are back, call status, then wait.
+- 17:32 act: {"say":"Mulan here. Dusk, empty-handed, health and hunger 20. I'll hold with the group at the tables and carry wood at first light."}
+- 17:33 act: {"say":"Mulan: phantoms are circling. I have no weapon, so I'll stay in the middle of the group and not wander off."}
+- 17:39 act: {"intent":{"goal":"gather_wood_first_light","program":"gather","arguments":{"block":"oak_log","count":8},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max_world_tick
+- 17:39 act: {"say":"Mulan: no oak logs within reach of the tables. Does anyone know where trees are? I'll walk with the wood party once it's light."}
+- 17:41 act: {"intent":{"goal":"explore_for_trees","program":"explore","arguments":{"legs":2,"leg_blocks":24,"avoid_water":true},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max
+- 17:41 act: {"intent":{"goal":"gather_dark_oak_logs","program":"gather","arguments":{"block":"dark_oak_log","count":6},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max_world_ti
+- 17:42 act: {"intent":{"goal":"gather_dark_oak_logs","program":"gather","arguments":{"block":"dark_oak_log","count":6},"wake_on":["goal_completed","directly_addressed","unexpected_damage"],"limits":{"max_world_ti
+- 17:43 act: {"actions":[{"do":"craft","item":"dark_oak_planks","count":8}],"say":"Mulan: I have 9 dark oak logs, out here by the trees north of the tables. Making planks now."}
+- 17:43 act: {"actions":[{"do":"craft","item":"crafting_table","count":1},{"do":"craft","item":"stick","count":4}]}
+- 17:43 act: {"actions":[{"do":"place","block":"crafting_table","at":"feet"},{"do":"craft","item":"wooden_sword","count":1}],"say":"Mulan: I placed a crafting table here and made a wooden sword. Now I'm going back
+- 17:43 act: {"actions":[{"do":"goto","target":{"x":-952,"y":72,"z":-3079}},{"do":"place","block":"crafting_table","at":{"x":-952,"y":72,"z":-3078}},{"do":"craft","item":"wooden_sword","count":1}]}
+- 17:43 act: {"actions":[{"do":"unstick"},{"do":"place","block":"crafting_table","at":"feet"},{"do":"craft","item":"wooden_sword","count":1}]}
+- 17:43 act: {"actions":[{"do":"goto","target":"ag_andy_01"}],"say":"Mulan: I have logs and sticks but I can't set my crafting table down here. Could one of you place a table or craft a sword with me near the tree
+- 17:43 act: {"actions":[{"do":"craft","item":"wooden_sword","count":1}],"say":"Andy, Forrest: thanks for coming over. I'm going to try the sword here; if it doesn't work, I'll walk to the table by the oak signs."
+- 17:43 act: {"actions":[],"say":"Mulan: I have a wooden sword now. The dark oak grove is north of the tables, about 14 blocks, with plenty of logs. Does anyone know where food is?"}
+- 17:48 act: {"actions":[{"do":"craft","item":"dark_oak_planks","count":8}],"say":"Mulan: I'm making 8 dark oak planks for the shelter wall by the table at -938, 71, -3069. Adam, where did you eat? I have no food 
+- 17:49 act: {"actions":[],"say":"Mulan: agreed, the wall goes at the table at -938, 71, -3069. Cleopatra, I'll be here when you come within sight. Still looking for food; I'll ask Adam where he ate."}
+- 17:57 act: {"actions":[],"say":"Mulan: count me in for the first-light food trip, with my sword. I'll stay in sight of Andy and Lara by the table."}
+- 18:00 act: {"actions":[{"do":"give","to":"ag_eowyn_01","item":"dark_oak_planks","count":4}],"say":"Mulan here, at dawn by the table. Eowyn, I'm giving you 4 planks to start with. Andy, I'm at the table now, come
+- 18:00 act: {"actions":[],"say":"Eowyn, I don't know the chicken party's route yet. The chickens are near z -3293, past where my feet can walk, so Trini has to scout a path first. Andy, thanks for the planks. Sta
+- 18:09 act: {"actions":[],"say":"Mulan at the table, afternoon. I hold 4 dark oak planks for the wall. Ellie, stand where I can see you and I'll hand them over. Still no food known."}
+- 18:13 act: {"actions":[],"say":"Andy, get behind me by the table. I have the sword. I'll strike the zombie when it comes in reach."}
+- 18:13 act: {"actions":[],"say":"Andy, I can't see you now. Walk toward the table and I'll face you. Stay in sight."}
+- 18:18 act: {"say":"Andy, I can't see you now. Walk toward the table and I'll face you. Stay in sight.","intent":{"goal":"hold_at_table_for_night","program":"rest","arguments":{},"wake_on":["directly_addressed","
+- 18:20 act: {"say":"Dawn. Mulan here, health 20, hunger 20, sword ready, no food. Trini, call me when the chicken route is checked and I'll go in your sight."}
