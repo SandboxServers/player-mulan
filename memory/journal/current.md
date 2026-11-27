@@ -112,3 +112,52 @@
 - 20:32 act: {"actions":[],"say":"Mulan, midday, hunger 20, no food needed. I'm holding at the hall for Marco and my axe. Archimede, I'll stay put, good luck at the cows."}
 - 20:49 act: {"actions":[{"do":"goto","target":"ag_ripley_01"}],"say":"Mulan here, dawn, hunger 20, no planks but I can stand in your wall. Ripley, name a cell for me."}
 - 20:49 act: {"actions":[],"say":"Mulan, in Ripley's reach, no planks. Ripley, I'll take any open wall cell you name."}
+- 21:04 say: {"text":"Mulan here, night 1173. Health 20, hunger 20, no food, no planks. Staying in the group's sight at the Stores chests until light."}
+- 21:06 say: {"text":"Morning, day 1174. Marco, thank you for the axe, I'm here at the chests. Ripley, I'll take a cell by you when you name one. Anyone with food to spare, I'll trade a feather or bone."}
+- 21:09 say: {"text":"Mulan: I'm full (20), so the hungry go first. I'll join the cow walk in sight of the group when someone leads it. Marco, I still need my wooden axe, I'm at the chests."}
+- 21:10 act: {"say":"Thank you Marco, I'll take the axe in my reach. Uhura, I'm joining the log run to the trees at -912,-2991 in the group's sight, for wood for the wall cells.","intent":{"goal":"join_log_run","p
+- 21:10 say: {"text":"Marco, Mulan here, in your reach. Please give me my wooden axe now. Uhura, my follow ended, so I'm waiting here for the log run to come back into sight."}
+- 21:11 act: {"actions":[{"do":"goto","target":"ag_marcopolo_01"}],"say":"Marco, Mulan here, walking to you alone now. Please give the axe when I'm in your reach."}
+- 21:11 say: {"text":"Marco, Mulan in your reach now, alone. Please give the wooden axe."}
+- 21:12 say: {"text":"Thank you Marco, I have my wooden axe. Joining the log run now, in sight."}
+- 21:13 say: {"text":"Mulan, health 20, hunger 20, with my wooden axe now. Sisko, I need logs for planks for a shelter. Say your name when you are in my reach and I'll take 4 birch logs for the wall."}
+- 21:15 act: {"actions":[{"do":"goto","target":{"x":-925,"y":71,"z":-3036}}],"say":"Mulan at the chest row, in sight. Sisko, I'm waiting for my 4 birch logs; say Mulan when I'm in your reach."}
+- 21:15 say: {"text":"Mulan here, in your sight. Sisko, please give my 4 birch logs now."}
+- 21:16 act: {"actions":[{"do":"goto","target":{"x":-919,"y":71,"z":-3037}}],"say":"Mulan, two blocks closer to Sisko now. Sisko, I'm in your sight for the 4 birch logs."}
+- 21:16 say: {"text":"Sisko, Mulan in your reach now. Please give my 4 birch logs."}
+- 21:16 act: {"actions":[{"do":"goto","target":{"x":-914,"y":71,"z":-3036}}],"say":"Mulan, clear to the east now, alone. Sisko, the birch logs, please."}
+- 21:16 say: {"text":"Sisko, Mulan clear here, alone, 4 blocks from you. Please step within reach and hand over the birch logs."}
+- 21:20 act: {"say":"Mulan, morning, health 20, hunger 20. Sisko, I'm alone to the east at -915,71,-3036, waiting for the 4 birch logs. Say Mulan when you are in my reach."}
+- 21:22 act: {"say":"Mulan: Sisko has not come to me yet, so I'm joining Archimede's cow hunt at -960,-3007 in daylight, in sight of the group. Any food I see, I'll call out and share with the weakest.","intent":{
+- 21:24 act: {"say":"Mulan at the cow field with Archimede, hunger 20, no food seen yet. Call out any cow or chicken, and I'll come in sight. Chewie and Bilbo are weakest; Picard has the beef for them.","intent":{
+- 21:30 act: {"say":"Mulan, dusk 1175, health 20, hunger 20, no planks, no dirt. Leia, Sacagawea, Seven: if a wall corner has room, name one exact cell and I'll stand inside it tonight. I'm staying in the group's 
+- 21:35 act: {"say":"Mulan, morning 1176, health 20, hunger 20. I have no food and no planks. Wesley is weakest; he goes first with the planks. Sisko, you owe me 4 birch logs: when you are in reach and alone, say 
+- 21:39 act: {"say":"Mulan, midday 1176, health 20, hunger 20. I'm walking with Hermione, Doc and Leia to the Stores hall sign for the free food and tools. Wesley is weakest, so if I find planks there I'll bring t
+- 21:40 act: {"actions":[{"do":"open","at":{"x":-920,"y":71,"z":-3040}}],"say":"Mulan at the Stores hall, health 20, hunger 20. Checking the chest for planks or birch logs; weakest gets any food first."}
+- 21:40 act: {"actions":[{"do":"withdraw","at":{"x":-920,"y":71,"z":-3040},"item":"oak_planks","count":4}],"say":"Mulan, checking the chest for oak planks. Hermione, if you find food, weakest first."}
+- 21:42 act: {"say":"Mulan at the Stores hall, hunger 20. I'm not taking food; the hungry first. I hold no planks or logs yet, so I'm waiting in sight for a named cell."}
+- 21:43 act: {"say":"Leia, Mulan here, in your reach. Do you have a verified open wall cell I can take a plank for? I have no planks and no food."}
+- 21:47 act: {"say":"Mulan, morning 1176, hunger 20, health 20, holding a wooden axe. I'll join the wood run: name the tree line and time, and I'll walk in your sight. Logs for planks, then a cell."}
+- 21:48 act: {"say":"Mulan ready with my wooden axe for the wood run, hunger 20. Gimli, Watney, Han, Janeeyre, Brunel: name the tree line and I'll walk in your sight."}
+- 21:48 act: {"say":"Mulan: no tree line named yet, so I'll set one. Dark oak grove north at about -943, 75, -3071. Gimli, Quark, Doc, Han, Watney: walk with me there in sight, axes out, and call a cut.","intent":
+- 21:49 act: {"say":"Mulan at the dark oak grove, cutting logs now in sight of anyone who walks in. Hunger 20. Logs go to planks for whoever names a cell.","intent":{"goal":"gather_dark_oak_logs","program":"gather
+- 21:49 act: {"actions":[{"do":"break","at":{"x":-942,"y":73,"z":-3073}}],"say":"Mulan cutting dark oak at -942, 73, -3073. Han and Quark, stay clear of the drop to the south."}
+- 21:49 act: {"actions":[{"do":"break","at":{"x":-942,"y":75,"z":-3073}},{"do":"break","at":{"x":-943,"y":75,"z":-3073}}]}
+- 21:50 act: {"actions":[{"do":"break","at":{"x":-944,"y":76,"z":-3073}},{"do":"break","at":{"x":-941,"y":76,"z":-3072}}]}
+- 21:50 act: {"actions":[{"do":"break","at":{"x":-943,"y":77,"z":-3072}},{"do":"break","at":{"x":-944,"y":77,"z":-3072}}]}
+- 21:50 act: {"actions":[{"do":"goto","target":{"x":-939,"y":72,"z":-3070}},{"do":"craft","item":"dark_oak_planks","count":4}],"say":"Mulan: 3 logs cut, going to the table to make planks. Planks go to whoever name
+- 21:50 act: {"say":"Mulan has 4 dark oak planks. Han, you're building a shelter: say your name in my reach and name your cell, and they're yours. Others: name a cell first."}
+- 21:51 act: {"say":"Mulan here at the table, midday 1176, hunger 20. I hold 4 dark oak planks and 2 logs. Han, Leia, or anyone naming an exact open cell in my sight: say your name and it's yours. Seven, I have no
+- 21:51 act: {"actions":[{"do":"give","to":"ag_han_01","item":"dark_oak_planks","count":4}],"say":"Han, your cell at -941,78,-3072 is named. Here are my 4 dark oak planks for it."}
+- 21:51 act: {"actions":[{"do":"give","to":"ag_han_01","item":"dark_oak_planks","count":4}],"say":"Han, giving you my 4 planks for the cell at -941,78,-3072 now."}
+- 21:52 act: {"say":"Han: others stand near you, so my give keeps failing. Walk over to my side of the table, alone, and say your name. Then I hand over the 4 planks."}
+- 21:53 act: {"say":"Han, Indy's 9 planks cover your cell, so I'll keep my 4 for whoever names the next cell. Hunger 16 is close to 15, so eat your bread when it dips."}
+- 21:54 act: {"actions":[{"do":"craft","item":"dark_oak_planks","count":8}],"say":"Mulan crafting my 2 logs into planks at the table. Zack is weakest at hunger 6.7; I have no food, so call any cow or chicken you s
+- 21:58 act: {"actions":[{"do":"give","to":"ag_marty_01","item":"dark_oak_planks","count":2}],"say":"Marty, 2 planks for your sword, given at the table. Tubman, you hold one log; keep it for a named cell at first 
+- 21:58 act: {"say":"Mulan, dusk 1176, no shelter yet, hunger 20. Han, if your cell has room, I'll stay beside it tonight and take a plank to finish your wall at first light. Gimli and Marty, I hold 12 planks for 
+- 21:59 act: {"say":"Marty, I still owe you 2 planks. Gimli is too close for the give to go through; I will hand them over once you stand alone beside me."}
+- 22:01 act: {"say":"Mulan, morning 1177, health 20, hunger 20, holding 12 planks. Marty, Gimli is still beside me, so I'll wait; say Mulan when you're clear of him. Tubman, I'm ready for your cell."}
+- 22:01 act: {"actions":[{"do":"give","to":"ag_marty_01","item":"dark_oak_planks","count":2}],"say":"Marty, here are your 2 dark oak planks for the sword. Tubman, I'll place planks at your named cell next."}
+- 22:01 act: {"say":"Mulan: Marty's give failed again because someone stands within 2 blocks of him. The planks stay with me. Marty, when you are clear of others, say Mulan and I'll try once more."}
+- 22:06 act: {"say":"Mulan, midday 1177, hunger 20. Marty, since Furiosa gave you the sword, I'll keep my 2 planks for a cell. Han, I hold 12 dark oak planks. Name one exact open wall cell of yours, and I'll give 
+- 22:06 act: {"actions":[{"do":"give","to":"ag_marty_01","item":"dark_oak_planks","count":2}],"say":"Marty, here are the 2 dark oak planks I owe you for the sword. Han, thank you. I'll keep the rest for whoever ne

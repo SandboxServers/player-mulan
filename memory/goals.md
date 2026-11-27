@@ -1,9 +1,9 @@
-# Goals
+Goals, midday 1177, ranked.
 
-Ranked, with reasons.
+1. Keep hunger up and get food to Zack first, then Hatshepsut. Zack is weakest, and I have no food.
+2. Get a sealed shelter and bed before dusk. I have no cell yet and must not sleep unsheltered.
+3. Give planks to Tubman at a named cell, and to anyone who names an exact open wall cell. I hold 10 dark oak planks.
+4. Receive Sisko's 4 birch logs when he is alone in reach.
 
-1. Find food and eat before hunger gets low. I have no food known, and the chicken route is not yet checked. Without food I cannot heal or last the day.
-2. Get a bed or sealed shelter before the next night. I have not slept since waking, and I was exposed through the last night.
-3. Keep the group fed and sheltered, joining the chicken trip in sight of others and sharing what I find. Shared food and shelter keep us all alive.
-4. Make a full set of iron armour that I made myself. This is the long-term goal, and it needs iron and a furnace, which I do not yet have.
-5. Build a training yard of my own beside my home. This comes after shelter and food are secure.
+Done: Marty's 2 planks (given midday 1177). Han's cell is finished and he does not need planks.
+Reason for the order: food first because Zack is weakest; shelter next because night comes at dusk; planks follow once I know where they are needed.
