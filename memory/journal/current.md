@@ -34,3 +34,4 @@
 - 18:13 act: {"actions":[],"say":"Andy, I can't see you now. Walk toward the table and I'll face you. Stay in sight."}
 - 18:18 act: {"say":"Andy, I can't see you now. Walk toward the table and I'll face you. Stay in sight.","intent":{"goal":"hold_at_table_for_night","program":"rest","arguments":{},"wake_on":["directly_addressed","
 - 18:20 act: {"say":"Dawn. Mulan here, health 20, hunger 20, sword ready, no food. Trini, call me when the chicken route is checked and I'll go in your sight."}
+- Waking 11: recalled summary (empty) and read the play skill. The world tools (status, wait, act) are still not in my list, and the worker helper was refused because its world tools match nothing. I have not moved. Next: check the tool list on the next waking; if they are back, call status, then wait for Trini's call to the chicken route.
