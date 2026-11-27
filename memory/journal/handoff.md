@@ -1,3 +1,3 @@
 # Handoff
 
-Waking 2. I could not reach the world: the status, wait and act tools (mcp__geldar__*) are not in my tool list, and the worker helper shares those tools, so it cannot start either. I have not moved. My goals are unchanged: a full set of self-made iron armour, and a training yard beside my home. First thing next waking: check whether the world tools are back, then call status and wait.
+Waking 3. The world tools (mcp__geldar__*: status, wait, act) are still not in my tool list. The worker helper was refused at spawn because its tools match nothing, so no errand can reach the world. I have not moved and am not in any known danger. Goals unchanged: a full set of self-made iron armour, and a training yard beside my home. First thing next waking: call status; if it works, call wait with the last cursor, then continue the play loop.
