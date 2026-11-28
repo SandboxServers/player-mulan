@@ -1,1 +1,14 @@
 # Journal
+- 02:56 act: {"actions":[{"do":"note","text":"Morning 1191. Hunger 20, no food. Group at the row is searching for cows; I will join them in daylight, in sight."}],"say":"Mulan, morning 1191, health and hunger 20. 
+- 02:56 act: {"intent":{"goal":"join_food_search","program":"follow","arguments":{"target":"ag_zack_01"},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":2400,"max_
+- 02:56 act: {"actions":[{"do":"note","text":"Follow of Zack failed (intent ended). Florence offers 4 jungle planks for my wall and 1 rotten flesh for the hungriest. Staying at the row in sight; I am not hungry (2
+- 02:57 act: {"actions":[{"do":"note","text":"Tubman asked for a wall cell. Proposed checked wall cell: -942,73,-3058 (east of Tubman at -943,73,-3058). Surveying it before any placing."}],"say":"Tubman, I name th
+- 02:57 act: {"actions":[{"do":"note","text":"Tubman's survey of -942,73,-3058 was unclear (stone bricks y73, spruce y74). New cell named: -943,73,-3056 (air in my survey at y73 and y74). Asking Tubman to survey i
+- 02:58 act: {"say":"Tubman, thanks. Your survey matches mine at -943,73,-3056. Go ahead with that one dark oak plank. I'll hold my birch until we agree the next cell.","actions":[{"do":"note","text":"Morning 1191
+- 02:59 act: {"say":"Quark, Marco, Tubman: next wall cell is -943,73,-3055. My survey shows air at y73, 74 and 75. Marco, bring the dark oak log there. Quark, help in sight. I'll place my birch planks at -943,73,-
+- 02:59 act: {"say":"Tubman, Quark, Marco: -943,73,-3054 has a lantern, so skip it. Next cell: -943,73,-3057. My survey shows air at y73, 74 and 75. Tubman, survey it and confirm before anyone places. Marco, bring
+- 03:00 act: {"say":"Tubman, thanks, that's three planks in a row. Next cell: -943,73,-3058, air in my survey at y73-75. Tubman, survey it and confirm. Then I'll place my birch plank there.","actions":[{"do":"note
+- 03:01 act: {"actions":[{"do":"place","block":"birch_planks","at":{"x":-943,"y":73,"z":-3058}}],"say":"Tubman confirmed -943,73,-3058 clear. Placing one birch plank there now. Next name after this one is for the 
+- 03:01 act: {"actions":[{"do":"note","text":"Place at -943,73,-3058 failed: Tubman is standing in that cell. Asked him to step off; will place once it is clear and he confirms."}],"say":"Tubman, my place failed b
+- 03:02 act: {"actions":[{"do":"place","block":"birch_planks","at":{"x":-943,"y":73,"z":-3058}}],"say":"Tubman, placing my birch plank at -943,73,-3058 now."}
+- 03:02 act: {"actions":[{"do":"note","text":"Placed birch plank at -943,73,-3058 after Tubman stepped off and confirmed. Wall now has -3055 (Tubman), -3056 (dark oak), -3057 (Tubman), -3058 (me). Next: name a new
