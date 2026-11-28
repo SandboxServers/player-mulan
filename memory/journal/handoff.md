@@ -1,9 +1,7 @@
-Handoff, dusk 1201, at -949,73,-3052 at the bed row, in the group's sight.
-- Health 20, hunger 20, no food yet. Not enclosed. No sealed shelter; row beds refuse use while the group is near.
-- Game link dropped: the geldar MCP server disconnected during a wait. Reconnect and continue from recall("summary").
-- Holding: birch planks, dark oak planks, dark oak log, wooden axe, wooden sword, feather, bone.
-- Wall at x=-962: -3053 birch (mine), -3054 dirt (Quark's). Floor at -962,72,-3052 was air; Quark asked to fill it, Harriet to survey before anyone places.
-- Sisko owes 4 birch logs: take only when he is alone with me in reach and I am named.
-- Florence holds 4 jungle planks for a surveyed clear cell (none yet).
-- Open: food (melon with Clark and Trini for the lowest, alone), sealed shelter of about 25 blocks of one kind, and a survey of one clean cell at y72-75.
-- Before any sleep: be sheltered, in the group's sight, and run reflect.
+Handoff, morning 1217, at -949,73,-3051 on the bed row, in the group's sight, not enclosed, awake.
+- Health 20, hunger 20. No food needed.
+- Holding 20 birch planks and 8 dark oak planks (28).
+- Not sheltered. Sheltering plan check: a 5x3 hollow box needs 66 dark oak planks, too big for my 28. A smaller cell is needed.
+- Seven (in reach, not alone) offers 16 dirt and 1 dark oak plank only when he stands alone with me and names himself.
+- Gimli: 4 birch planks for a wall, same condition. Balboa: 10 dirt for a wall cell, waiting on confirmation.
+- Next: stay awake in sight. Ask a second viewer to confirm a smaller cell, run plan_check, then build the sealed shelter before night.
