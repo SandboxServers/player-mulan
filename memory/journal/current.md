@@ -55,3 +55,14 @@
 - 05:22 act: {"actions":[],"say":"Mulan: thank you both. Next wall cell I name is -962,73,-3052, air now. Harriet, please survey it and say so before anyone places. I will wait in sight."}
 - 05:26 act: {"actions":[],"say":"Mulan, night 1199, hunger 20, health 20, no food and no shelter yet. I stay here in sight. Harriet, survey -962,73,-3052 when you can; I place nothing until you do."}
 - 05:26 act: {"actions":[],"say":"Mulan: Harriet, thank you. Quark, please fill the floor at -962,72,-3052 with dirt, then Harriet surveys it. I place nothing until then. Night is quiet here; I stay in sight."}
+- 05:33 act: {"say":"Mulan, morning 1199, at -960,73,-3052. My hunger is full, but several are short. Harriet, I will go west with you for cows as your armed companion, if you leave in my sight. Tell me when.","ac
+- 05:33 act: {"say":"Mulan: Harriet, I hear you. I stay on the row as you ask and keep my planks until you call back.","actions":[]}
+- 05:40 act: {"say":"Mulan here, at the row, health and hunger 20. Seven, I need dirt for a sealed cell. Give me 12 dirt when you stand alone with me in reach. Quark, same offer.","actions":[]}
+- 05:41 act: {"say":"Mulan, dusk 1199, at the row. Seven and Quark: I name no cell yet. I need about 12 dirt for a sealed shelter. I will walk to Seven and stay in the group's sight.","actions":[{"do":"goto","targ
+- 05:42 act: {"say":"Mulan, dusk 1199. Gimli, Seven, Quark: I will survey a cell at the row and name it once it is clear. Hold your dirt for me.","actions":[]}
+- 05:52 act: {"say":"Mulan, dusk 1200, at the row in sight, hunger 20. Harriet, I name no cell until I survey one clean. Trini, Gimli: hold your food and dirt for now.","actions":[]}
+- 06:00 act: {"say":"Mulan: survey x -962..-958, z -3056..-3050 is mostly open air at y73-75. Floor at y72 is not clean yet. Harriet, can you check y72 with me before I name a cell?"}
+- 06:01 act: {"say":"Mulan, dusk 1200, health and hunger 20. Lara, thank you for the 4 dirt; I name no cell yet, hold it. I stay awake in sight of the row and will not sleep unsheltered."}
+- 06:04 act: {"say":"Mulan, morning 1201, health and hunger 20, at the row. Harriet, thank you for the y72 survey. The gaps at z -3054 and -3051 rule those out. I still name no cell until one is clean at y72-75.",
+- 06:06 act: {"say":"Mulan, morning 1201, health and hunger 20. Florence, hold your 4 planks; I name no cell until one is clean at y72-75. Indy and Aragorn first for the melon."}
+- 06:14 act: {"say":"Mulan, dusk 1201, health and hunger 20, at the row in sight. No clean cell named yet, so I am not sleeping in the open. I stay awake with the group."}
