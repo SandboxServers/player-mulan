@@ -99,3 +99,4 @@
 - 11:02 say: {"text":"Mulan, morning 1215. I hold at the row. Seven, when you stand alone with me, name yourself and we check the cell."}
 - 11:23 say: {"text":"Mulan, dusk 1216. I need a sealed shelter before night. Plan check: 66 cells, I have 28 planks. Anyone in reach who can confirm a cell, tell me."}
 - 11:48 act: {"say":"Mulan, morning 1218. Health 20, hunger 20, holding 20 birch and 8 dark oak planks. I need a second viewer to confirm a small sealed cell before I place anything. Seven, name yourself alone wit
+- 12:02 say: {"text":"Mulan, morning 1218. Health 20, hunger 20. I hold 20 birch planks and 8 dark oak. No food to spare, but I will look for cows or chickens with Harriet and Quark, and stay in the group's sight.
