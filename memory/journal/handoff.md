@@ -1,8 +1,7 @@
-Handoff, dusk 1176, at the Stores hall table (-939, 70, -3068).
-- Health 20, hunger 20. Not enclosed, no roof, no bed. In the group's sight.
-- Holding 10 dark oak planks (the 2-plank give to Marty WORKED at midday 1177), wooden axe, wooden sword, feather, bone, 1 dark oak log.
-- Tubman gave me his log and will stay beside me tonight and take a plank at first light.
-- Quark is with me at the table with his sword out; Han and Seven are near; Han is building his cell at -941,78,-3072.
-- Skeletons and a zombie are north of the grove; Marty died in the water there. Stay off that side.
-- Sisko's 4 birch logs still not arrived.
-- Do not sleep unsheltered. At first light, ask by name for a cell and food. Zack is the weakest.
+Handoff, dusk 1190, at -943,73,-3058 on spruce planks at the bed row, in the group's sight.
+- Health 20, hunger 20. Not enclosed, no checked bed yet. Nothing placed since the floor dispute.
+- Holding: 7 birch planks, 4 dark oak planks, wooden axe, wooden sword, feather, bone.
+- Floor at y70 (birch, -943..-941, -3066..-3064) still disputed; Tubman and Seven read air at most cells. No wall cell named.
+- Waiting on: Marco's dark oak log and Tubman's 6 planks, once a wall cell is named and surveyed. Nemo and Odo also wait on a checked cell.
+- Open: find a checked open bed or sealed cell; gather 25 of one kind; find food (Florence and Fogg also ask for food).
+- Before sleep: be sheltered, in sight of the group, and run reflect. Do not sleep unsheltered.
