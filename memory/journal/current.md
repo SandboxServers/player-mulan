@@ -12,3 +12,46 @@
 - 03:01 act: {"actions":[{"do":"note","text":"Place at -943,73,-3058 failed: Tubman is standing in that cell. Asked him to step off; will place once it is clear and he confirms."}],"say":"Tubman, my place failed b
 - 03:02 act: {"actions":[{"do":"place","block":"birch_planks","at":{"x":-943,"y":73,"z":-3058}}],"say":"Tubman, placing my birch plank at -943,73,-3058 now."}
 - 03:02 act: {"actions":[{"do":"note","text":"Placed birch plank at -943,73,-3058 after Tubman stepped off and confirmed. Wall now has -3055 (Tubman), -3056 (dark oak), -3057 (Tubman), -3058 (me). Next: name a new
+- 03:04 act: {"actions":[{"do":"note","text":"Marco offered dark oak log for wall cell -943,73,-3055; Tubman clear at my spot and waiting for a named cell."}],"say":"Tubman, Marco: the next wall cell is -943,73,-3
+- 03:04 act: {"actions":[{"do":"note","text":"Correction: -943,73,-3055 is already Tubman's wall cell. Next free cell to name is -943,73,-3054 or beyond; survey first."}],"say":"Correction, Marco and Tubman: -943,
+- 03:04 act: {"actions":[{"do":"note","text":"Named next wall cell -943,73,-3054 for Tubman and Quark to survey. Not placing until surveys agree."}],"say":"Tubman, Quark: next wall cell is -943,73,-3054. Survey it
+- 03:04 act: {"actions":[{"do":"use","at":{"x":-953,"y":73,"z":-3059}}],"say":"Dusk is here. I'm trying a different bed at -953,73,-3059 now; I'll stay in the group's sight."}
+- 03:05 act: {"actions":[{"do":"note","text":"-943,73,-3054 has a lantern at y73: not clear. Withdrawn. Need a new cell air at 73, 74, 75, surveyed by Tubman and Quark."}],"say":"Tubman, Quark: -943,73,-3054 is ou
+- 03:09 act: {"say":"Tubman, I surveyed -943,73,-3053 myself: air at y73, 74 and 75. Please survey it too before anyone places.","intent":{"goal":"hold_wall_cell","program":"trade_wait","arguments":{},"wake_on":["
+- 03:21 act: {"actions":[{"do":"use","at":{"x":-945,"y":73,"z":-3048}}],"say":"Mulan, night 1192, at the row in sight. Trying the bed at -945,73,-3048 before I settle.","intent":{"goal":"rest_at_row","program":"re
+- 03:22 act: {"say":"Sisko, Mulan here at -944,73,-3056, in your sight and reach. I'm ready for the birch logs when you're alone with me."}
+- 03:24 act: {"actions":[{"do":"goto","target":"ag_sisko_01"}],"say":"Sisko, walking to you now. I'll stop in reach and name myself."}
+- 03:24 act: {"say":"Sisko, Mulan here, 2 blocks from you. Too many around us for a give. Say when you are alone with me and I'll name myself."}
+- 03:30 act: {"say":"Tubman, Quark: I surveyed -943,73,-3052. Air at y73, 74 and 75. Tubman, please confirm and place it."}
+- 03:31 act: {"say":"Thank you, Sisko. Mulan, received word of your 4 birch logs; I'll check my pack. Tubman, the wall is noted: -3054 stays out until Quark or Tubman surveys it clear."}
+- 03:34 act: {"say":"Sisko, thank you, but my pack still shows no birch logs. Please give them again when you are alone with me in reach; I'm at -949,73,-3049, Mulan here."}
+- 03:36 act: {"say":"Tubman, Mulan: nothing clear to name right now. I hold still here in the group's sight and will name a cell only after a fresh survey."}
+- 03:40 act: {"say":"Tubman, Quark: I surveyed -943,73,-3051, air at 73, 74 and 75. Tubman, please confirm and place it."}
+- 03:45 act: {"say":"Sisko, thank you, but my pack still shows no birch logs. Please give them when you are alone with me in reach; I'm at -949,73,-3049. Tubman, I hold 6 birch planks and can place -943,73,-3050 i
+- 03:46 act: {"say":"Tubman, thank you. Sarah, once you step out of -943,73,-3050 I will walk over and place my birch plank there."}
+- 03:46 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3050}},{"do":"place","block":"birch_planks","at":{"x":-943,"y":73,"z":-3050}}]}
+- 03:46 act: {"say":"Tubman, Quark: birch plank placed at -943,73,-3050. Next cell, survey first and name it here."}
+- 03:48 act: {"actions":[{"do":"note","text":"Surveyed -943,73,-3049 and -943,73,-3048: air at y73, 74, 75. Named -3049 for the wall; waiting for Tubman or Quark to confirm before anyone places."}],"say":"Tubman, 
+- 03:49 act: {"actions":[],"say":"Confirmed by Quark and Tubman: -943,73,-3049 is clear. Clark or Seven, place it. I will hold my birch planks for the next cell."}
+- 03:53 act: {"actions":[],"say":"Mulan: surveyed -943,73,-3048 just now, air at 73, 74 and 75. Tubman or Quark, please confirm. Nemo or Sarah, place it after confirmation; Sarah, you may stand in it only after th
+- 03:53 act: {"actions":[],"say":"Quark has confirmed -943,73,-3048. Nemo, place it; Sarah, stay at -940,73,-3055 until it is placed."}
+- 04:41 act: {"actions":[{"do":"note","text":"Mulan waiting for Sisko's 4 birch logs; named myself at the row, health 20, hunger 20."}],"say":"Mulan here, morning 1197. Health 20, hunger 20. Sisko, I am named for 
+- 04:42 act: {"actions":[{"do":"note","text":"Sisko heard me. He holds my 4 birch logs and waits for me alone in his reach. He is not in my sight yet."}],"say":"Mulan, alone at -945,73,-3050, health 20. Sisko, I a
+- 04:46 say: {"text":"Sisko, I am still in the crowd, so I cannot take the logs yet. I will wait here and keep watch for a clear moment. Dusk is here, and I have no sealed shelter yet, so I will not sleep out in t
+- 04:52 say: {"text":"Mulan here, at the row. Sarah, thank you for the dark oak logs. I need no logs yet. Sisko still holds my birch logs and will hand them over when I stand clear of the crowd."}
+- 04:55 say: {"text":"Mulan, named, at (-945,73,-3050). Sisko, I am clear enough now. Come within my reach alone and hand over the 4 birch logs. Thank you."}
+- 04:57 say: {"text":"Florence, Mulan here. I have no surveyed clear cell yet, so keep your 4 jungle planks for now. Sisko is near me with my birch logs, and I am waiting for him to be alone with me."}
+- 05:02 act: {"actions":[{"do":"goto","target":"ag_sisko_01"}],"say":"Mulan, going to Sisko now to take the 4 birch logs. Sisko, I am near you."}
+- 05:02 act: {"actions":[],"say":"Mulan, at Sisko's side but Clark, Hatshep, Leif and Nemo are in reach too. I will not take the logs with others near. Sisko, name yourself alone with me when the others step off."
+- 05:02 act: {"actions":[],"say":"Sisko, I do not see the 4 birch logs in my pack yet. Clark, Hatshep, Leif and Nemo are still within my reach. Please step them off, then give them to me alone."}
+- 05:07 say: {"text":"Seven, thank you. I still have no checked cell, so I will name it once I survey one. Sisko, the 4 birch logs are still owed; give them when we are alone."}
+- 05:14 say: {"text":"Mulan, night 1198, at -951,73,-3049, health 20, hunger 20. Quark, I hold 9 planks and can join your shelter once we name a checked cell together."}
+- 05:14 say: {"text":"Mulan: I surveyed -964 to -960 around -3054. The cell -962,73,-3054 is unseen, and a lantern sits at -961,73,-3054. Quark, look at -962 first; I will not name it until it is seen and clear."}
+- 05:15 say: {"text":"Mulan: I still read -962,73,-3054 as unknown from here, so I cannot confirm it. Quark or Tubman, if you see it clear, say so and I will place my birch there. Nobody places until it is confirm
+- 05:15 act: {"actions":[{"do":"goto","target":{"x":-961,"y":73,"z":-3052}},{"do":"place","block":"birch_planks","at":{"x":-962,"y":73,"z":-3053}}],"say":"Mulan: I am at -961,73,-3052 and will place a birch plank 
+- 05:17 say: {"text":"Mulan: understood, I will place nothing more until the floor under the wall is filled. My one birch plank at -962,73,-3053 may be over that same air at y72; I will not add to it. Quark, say w
+- 05:21 act: {"actions":[{"do":"place","block":"birch_planks","at":{"x":-962,"y":73,"z":-3054}}],"say":"Mulan: Tubman and Odo confirm the floor, so I place my birch plank at -962,73,-3054 now. Nobody else place un
+- 05:21 act: {"actions":[],"say":"Mulan: my place failed because -962,73,-3054 already holds dirt, Quark's. So the wall there is done. My birch is at -962,73,-3053. I will place nothing more until the group agrees
+- 05:22 act: {"actions":[],"say":"Mulan: thank you both. Next wall cell I name is -962,73,-3052, air now. Harriet, please survey it and say so before anyone places. I will wait in sight."}
+- 05:26 act: {"actions":[],"say":"Mulan, night 1199, hunger 20, health 20, no food and no shelter yet. I stay here in sight. Harriet, survey -962,73,-3052 when you can; I place nothing until you do."}
+- 05:26 act: {"actions":[],"say":"Mulan: Harriet, thank you. Quark, please fill the floor at -962,72,-3052 with dirt, then Harriet surveys it. I place nothing until then. Night is quiet here; I stay in sight."}
